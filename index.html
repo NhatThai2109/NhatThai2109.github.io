@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nguyễn Nhật Thái · QA Engineer</title>
+  <meta name="description" content="QA Engineer in Ho Chi Minh City working across manual, automation and performance testing, AI chatbot testing and data analytics.">
+  <meta property="og:title" content="Nguyễn Nhật Thái · QA Engineer">
+  <meta property="og:description" content="Manual, automation and performance testing for business systems. Testing AI products and building with AI coding agents.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b0f14">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      var t = localStorage.getItem('theme');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand__mark">NT</span>
+        <span class="brand__name">Nhật Thái</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#services">What I do</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle colour theme">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a class="btn btn--small btn--primary nav__cta" href="https://www.linkedin.com/in/nguyennhatthai-aute/" target="_blank" rel="noopener">Let's talk</a>
+        <button class="icon-btn nav__menu" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__copy reveal">
+          <p class="eyebrow"><span class="dot"></span> QA Engineer · Ho Chi Minh City</p>
+          <h1>I make sure software works the way <span class="grad">people expect.</span></h1>
+          <p class="lead">Manual, automation and performance testing for business systems. Lately I've been testing AI products and building my own with AI coding agents.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#work">See my work
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#contact">Get in touch</a>
+          </div>
+          <ul class="hero__meta">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Manual &amp; exploratory</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> UI, API &amp; DB automation</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Performance with k6</li>
+          </ul>
+        </div>
+
+        <div class="terminal reveal" aria-label="A playful test run describing my skills">
+          <div class="terminal__bar">
+            <span></span><span></span><span></span>
+            <p>quality-check.spec.ts</p>
+          </div>
+          <pre class="terminal__body" id="terminal"><code><span class="t-dim">$</span> npx run-quality-check --candidate "Nguyễn Nhật Thái"
+
+<span class="t-dim">  Candidate</span>
+<span class="t-pass">    ✓</span> understands the business first
+<span class="t-pass">    ✓</span> manual &amp; exploratory testing
+<span class="t-pass">    ✓</span> UI, API and database automation
+<span class="t-pass">    ✓</span> load, stress &amp; soak testing with k6
+<span class="t-pass">    ✓</span> AI chatbot evaluation &amp; red teaming
+<span class="t-pass">    ✓</span> data quality with SQL &amp; Python
+
+<span class="t-ok"> PASS </span> all checks passed <span class="t-dim">·</span> ready to ship<span class="caret"></span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="kicker">What I do</p>
+          <h2>Quality across the whole stack</h2>
+          <p class="section__sub">From the first exploratory session to automated suites in CI, load tests before launch, and the data behind it all.</p>
+        </header>
+
+        <div class="cards cards--3">
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+            <h3>Manual &amp; exploratory testing</h3>
+            <p>Functional, regression and smoke testing for web admin portals, Android and Flutter apps. Clear bug reports with evidence, and close work with BAs and developers on business rules.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg></div>
+            <h3>Test automation</h3>
+            <p>Frameworks for web and mobile UI, APIs and database checks in Java and TypeScript, with readable reports and pipelines that run on every change.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h3l3-8 4 16 3-8h3"/></svg></div>
+            <h3>Performance testing</h3>
+            <p>Load, stress, spike, soak and breakpoint tests with k6. Realistic traffic patterns, clear pass and fail thresholds, and reports a team can act on.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h7"/><circle cx="18" cy="16" r="3"/></svg></div>
+            <h3>API testing</h3>
+            <p>REST and tRPC testing with Postman and Newman, data-driven across environments, and wired into GitHub Actions.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6"/></svg></div>
+            <h3>AI chatbot testing</h3>
+            <p>Checking LLM assistants for answer accuracy against real data, access control, personal data leaks and prompt injection, with automated evals and red teaming.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></div>
+            <h3>Data &amp; analytics</h3>
+            <p>SQL and Python checks for migrations and system sync, plus dashboards, analysis and automated reports that support business decisions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="kicker">Experience</p>
+          <h2>Where I've worked</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <div class="timeline__when">Jul 2026 – Present</div>
+            <div class="timeline__body">
+              <h3>Freelance QA Engineer <span class="badge badge--live">Current</span></h3>
+              <p class="timeline__org">Self-employed · Remote</p>
+              <p>QA for business software teams, from manual testing to automation frameworks. Testing a retail and distribution platform and an AI sales assistant.</p>
+              <ul class="tags"><li>Selenium</li><li>Appium</li><li>TestNG</li><li>Playwright</li><li>Promptfoo</li></ul>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__when">Apr 2026 – Present</div>
+            <div class="timeline__body">
+              <h3>Data Analyst <span class="badge badge--live">Current</span></h3>
+              <p class="timeline__org">VitaDairy Vietnam · Ho Chi Minh City</p>
+              <p>Data analysis for one of Vietnam's leading dairy nutrition companies: dashboards, reports, internal data apps and automated pipelines.</p>
+              <ul class="tags"><li>SQL</li><li>Python</li><li>Power BI</li><li>Microsoft Fabric</li><li>Streamlit</li></ul>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__when">Dec 2023 – Mar 2026</div>
+            <div class="timeline__body">
+              <h3>QA Engineer</h3>
+              <p class="timeline__org">Teso Global · Ho Chi Minh City</p>
+              <p>QA for loyalty platforms and Zalo Mini Apps built for consumer brands: manual and API testing, a BDD automation framework, CI stress tests and k6 performance testing.</p>
+              <ul class="tags"><li>Java</li><li>Cucumber</li><li>Postman</li><li>k6</li><li>GitHub Actions</li></ul>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__when">Jun 2023 – Oct 2023</div>
+            <div class="timeline__body">
+              <h3>QC Intern</h3>
+              <p class="timeline__org">Khải Hoàn Holdings</p>
+              <p>Started my QA career with manual testing and my first automation scripts.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="edu reveal">
+          <div class="edu__item">
+            <span class="edu__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg></span>
+            <div><strong>B.Sc. Information Security</strong><span>Posts and Telecommunications Institute of Technology (PTIT) · 2024</span></div>
+          </div>
+          <div class="edu__item">
+            <span class="edu__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/></svg></span>
+            <div><strong>Automation Testing</strong><span>VTI Academy · 2023</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section" id="work">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="kicker">Selected work</p>
+          <h2>Projects I've tested and built</h2>
+          <p class="section__sub">Most client work lives in private repositories, so these are summaries. Happy to walk through any of them.</p>
+        </header>
+
+        <div class="work">
+          <article class="work__card work__card--feature reveal">
+            <div class="work__top"><span class="work__label">QA · Automation</span></div>
+            <h3>Retail &amp; distribution platform</h3>
+            <p>End-to-end QA for a web admin and Flutter mobile app covering sales, purchasing, inventory, receivables and permissions. Built a Java framework for UI, API and database checks, plus a read-only reconciliation tool that flags wrong balances.</p>
+            <ul class="tags"><li>Java</li><li>Selenium</li><li>Appium</li><li>TestNG</li><li>Allure</li><li>PostgreSQL</li></ul>
+          </article>
+
+          <article class="work__card reveal">
+            <div class="work__top"><span class="work__label work__label--ai">AI testing</span></div>
+            <h3>AI sales assistant</h3>
+            <p>Testing an LLM chatbot that answers from live business data: accuracy, role permissions, data leaks and prompt injection, with automated evals and red teaming.</p>
+            <ul class="tags"><li>Promptfoo</li><li>Python</li><li>Red teaming</li></ul>
+          </article>
+
+          <article class="work__card reveal">
+            <div class="work__top"><span class="work__label work__label--perf">Performance</span></div>
+            <h3>Loyalty platforms at scale</h3>
+            <p>Load, stress, spike, soak and breakpoint tests for consumer loyalty apps and Zalo Mini Apps, with test plans, standards and reports for the team.</p>
+            <ul class="tags"><li>k6</li><li>Postman</li><li>Newman</li><li>GitHub Actions</li></ul>
+          </article>
+
+          <article class="work__card reveal">
+            <div class="work__top"><span class="work__label">QA · Automation</span></div>
+            <h3>Loyalty app automation</h3>
+            <p>A BDD framework for web and Android loyalty apps, with Allure reports and results checked directly in the database.</p>
+            <ul class="tags"><li>Java</li><li>Selenium</li><li>Appium</li><li>Cucumber</li></ul>
+          </article>
+
+          <article class="work__card reveal">
+            <div class="work__top"><span class="work__label work__label--data">Data</span></div>
+            <h3>Business analytics</h3>
+            <p>Dashboards, analysis and automated reporting for a leading dairy nutrition company, turning customer data into decisions.</p>
+            <ul class="tags"><li>SQL</li><li>Power BI</li><li>Microsoft Fabric</li><li>Streamlit</li></ul>
+          </article>
+        </div>
+
+        <h3 class="subhead reveal">Built with AI coding agents</h3>
+        <div class="products">
+          <article class="product reveal">
+            <div class="product__head">
+              <span class="product__icon" aria-hidden="true">🦷</span>
+              <span class="badge">In development</span>
+            </div>
+            <h4>DentaLingo</h4>
+            <p>Dental English learning app for Vietnamese speakers, on web and mobile from one codebase, tested at every layer.</p>
+            <ul class="tags"><li>Next.js</li><li>Expo</li><li>Supabase</li><li>Playwright</li></ul>
+          </article>
+          <article class="product reveal">
+            <div class="product__head">
+              <span class="product__icon" aria-hidden="true">🌿</span>
+              <span class="badge badge--live">Live</span>
+            </div>
+            <h4>Góc Nhà Nhi Spa</h4>
+            <p>Production website for a spa with online booking and an admin panel, with accessibility and performance checks built in.</p>
+            <ul class="tags"><li>Next.js</li><li>Tailwind</li><li>Supabase</li><li>Cloudflare</li></ul>
+            <a class="link" href="https://gocnhanhi.com" target="_blank" rel="noopener">Visit site <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="section section--alt" id="stack">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="kicker">Toolbox</p>
+          <h2>Tools I work with</h2>
+        </header>
+        <div class="stack">
+          <div class="stack__group reveal"><h3>UI automation</h3><ul class="chips"><li>Selenium</li><li>Appium</li><li>Playwright</li><li>Cypress</li><li>Maestro</li></ul></div>
+          <div class="stack__group reveal"><h3>Frameworks &amp; reports</h3><ul class="chips"><li>TestNG</li><li>Cucumber</li><li>Allure</li><li>Vitest</li></ul></div>
+          <div class="stack__group reveal"><h3>API, performance &amp; AI</h3><ul class="chips"><li>Postman</li><li>Newman</li><li>k6</li><li>Promptfoo</li></ul></div>
+          <div class="stack__group reveal"><h3>Languages</h3><ul class="chips"><li>Java</li><li>TypeScript</li><li>JavaScript</li><li>Python</li><li>SQL</li></ul></div>
+          <div class="stack__group reveal"><h3>Data</h3><ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>Oracle</li><li>Power BI</li><li>Microsoft Fabric</li><li>Streamlit</li></ul></div>
+          <div class="stack__group reveal"><h3>CI/CD &amp; workflow</h3><ul class="chips"><li>GitHub Actions</li><li>Jenkins</li><li>Docker</li><li>Jira</li><li>Claude Code</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact__card reveal">
+          <p class="kicker">Contact</p>
+          <h2>Let's make your next release a calm one.</h2>
+          <p class="section__sub">Available for freelance testing projects and always happy to talk quality. The fastest way to reach me is LinkedIn.</p>
+          <div class="hero__cta contact__cta">
+            <a class="btn btn--primary" href="https://www.linkedin.com/in/nguyennhatthai-aute/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>
+              Message me on LinkedIn
+            </a>
+            <a class="btn btn--ghost" href="https://github.com/NhatThai2109" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> Nguyễn Nhật Thái</p>
+      <p class="footer__note"><span class="t-pass">✓</span> Built and tested with care</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
