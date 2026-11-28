@@ -3,16 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nguyễn Nhật Thái — QA Engineer</title>
-  <meta name="description" content="QA Engineer in Ho Chi Minh City. Manual, automation and performance testing, AI chatbot testing, SQL and data analytics.">
-  <meta property="og:title" content="Nguyễn Nhật Thái — QA Engineer">
-  <meta property="og:description" content="Manual, automation and performance testing for business systems.">
+  <title>Nguyễn Nhật Thái · QA Engineer</title>
+  <meta name="description" content="QA Engineer in Ho Chi Minh City: manual, automation and performance testing, SQL database checks, AI chatbot testing and data analytics.">
+  <meta property="og:title" content="Nguyễn Nhật Thái · QA Engineer">
+  <meta property="og:description" content="Manual, automation and performance testing for business systems. SQL, k6, AI chatbot testing.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nhatthai2109.github.io/">
+  <meta name="theme-color" content="#0a0e13">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script>
     document.documentElement.classList.add('js');
@@ -21,247 +22,395 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span id="progress"></span></div>
 
-  <header class="top">
-    <div class="wrap top__inner">
-      <a class="top__name" href="#">Nguyễn Nhật Thái</a>
-      <nav class="top__nav" aria-label="Sections">
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand__mark">NT</span>
+        <span class="brand__name">Nhật Thái</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
         <a href="#approach">Approach</a>
-        <a href="#services">Services</a>
+        <a href="#services">What I do</a>
         <a href="#experience">Experience</a>
         <a href="#work">Work</a>
         <a href="#contact">Contact</a>
       </nav>
-      <div class="top__meta">
-        <span class="mono clock" aria-label="Local time in Ho Chi Minh City">HCMC <span id="clock">--:--</span></span>
-        <button class="theme" id="theme" type="button" aria-label="Switch colour theme"><span class="theme__dot"></span></button>
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle colour theme">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a class="btn btn--small btn--primary nav__cta" href="https://www.linkedin.com/in/nguyennhatthai-aute/" target="_blank" rel="noopener">Let's talk</a>
+        <button class="icon-btn nav__menu" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
       </div>
     </div>
   </header>
 
   <main id="main">
-    <!-- Intro -->
-    <section class="intro wrap">
-      <div class="intro__text">
-        <p class="mono label">QA Engineer · Ho Chi Minh City</p>
-        <h1>I test software the way <em>people actually use it</em>, then automate what keeps it working.</h1>
-        <p class="intro__lead">Three years across manual, automation and performance testing for retail, loyalty and admin systems. I write SQL as comfortably as test cases, and lately I test AI assistants too.</p>
-        <p class="intro__links">
-          <a class="ul" href="https://www.linkedin.com/in/nguyennhatthai-aute/" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="ul" href="https://github.com/NhatThai2109" target="_blank" rel="noopener">GitHub</a>
-          <a class="ul" href="#work">Selected work</a>
-        </p>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__copy reveal">
+          <p class="eyebrow"><span class="dot"></span> QA Engineer · Ho Chi Minh City</p>
+          <h1>I make sure software works the way <span class="grad">people expect.</span></h1>
+          <p class="lead">Manual, automation and performance testing for business systems, with SQL checks on the data behind every screen. Lately I've been testing AI products and building my own with AI coding agents.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#work">See my work
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#contact">Get in touch</a>
+          </div>
+          <ul class="hero__meta">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Manual &amp; exploratory</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> UI, API &amp; SQL automation</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Performance with k6</li>
+          </ul>
+        </div>
+
+        <div class="terminal reveal" id="terminal">
+          <div class="terminal__bar">
+            <span class="terminal__dots"><i></i><i></i><i></i></span>
+            <div class="terminal__tabs" role="tablist" aria-label="Examples">
+              <button class="tab is-active" role="tab" aria-selected="true" data-tab="spec">quality-check.spec.ts</button>
+              <button class="tab" role="tab" aria-selected="false" data-tab="k6">load-test.js</button>
+              <button class="tab" role="tab" aria-selected="false" data-tab="sql">verify.sql</button>
+            </div>
+          </div>
+          <pre class="terminal__body"><code id="termCode"></code></pre>
+          <div class="terminal__foot"><span class="terminal__status"><i></i> passing</span><span>main</span></div>
+
+          <template id="tpl-spec"><span class="t-dim">$</span> npx run-quality-check --candidate "Nguyễn Nhật Thái"
+
+<span class="t-dim">  Candidate</span>
+<span class="t-pass">    ✓</span> understands the business first
+<span class="t-pass">    ✓</span> manual &amp; exploratory testing
+<span class="t-pass">    ✓</span> UI, API and database automation
+<span class="t-pass">    ✓</span> load, stress &amp; soak testing with k6
+<span class="t-pass">    ✓</span> AI chatbot evaluation &amp; red teaming
+<span class="t-pass">    ✓</span> data quality with SQL &amp; Python
+
+<span class="t-ok"> PASS </span> all checks passed <span class="t-dim">·</span> ready to ship</template>
+
+          <template id="tpl-k6"><span class="t-dim">$</span> k6 run load-test.js
+
+<span class="t-dim">  scenarios:</span> ramping-vus <span class="t-dim">·</span> 0 → 500 VUs <span class="t-dim">·</span> 10m
+
+<span class="t-pass">  ✓</span> status is 200
+<span class="t-pass">  ✓</span> response time &lt; 500ms
+
+<span class="t-dim">  checks.........................:</span> <span class="t-pass">100.00%</span>
+<span class="t-dim">  http_req_duration..............:</span> p(95)=<span class="t-num">312ms</span>
+<span class="t-dim">  http_req_failed................:</span> <span class="t-pass">0.00%</span>
+
+<span class="t-ok"> PASS </span> all thresholds met</template>
+
+          <template id="tpl-sql"><span class="t-com">-- does the screen match the database?</span>
+<span class="t-kw">SELECT</span> o.code, o.total,
+       <span class="t-kw">SUM</span>(i.qty * i.price) <span class="t-kw">AS</span> expected
+<span class="t-kw">FROM</span> orders o
+<span class="t-kw">JOIN</span> order_items i <span class="t-kw">ON</span> i.order_id = o.id
+<span class="t-kw">GROUP BY</span> o.code, o.total
+<span class="t-kw">HAVING</span> o.total &lt;&gt; <span class="t-kw">SUM</span>(i.qty * i.price);
+
+<span class="t-dim">(0 rows)</span>
+
+<span class="t-ok"> PASS </span> every order total matches its lines</template>
+        </div>
       </div>
 
-      <aside class="checks" aria-label="A small joke: my skills as CI checks">
-        <div class="checks__head">
-          <span class="checks__ok" aria-hidden="true">✓</span>
-          <div>
-            <strong>All checks have passed</strong>
-            <span>7 successful checks</span>
-          </div>
+      <div class="marquee" aria-label="Tools I use">
+        <div class="marquee__track">
+          <span>Selenium</span><span>Appium</span><span>Playwright</span><span>Cypress</span><span>TestNG</span><span>Cucumber</span><span>Postman</span><span>k6</span><span>SQL</span><span>PostgreSQL</span><span>MySQL</span><span>Promptfoo</span><span>Python</span><span>Power BI</span><span>GitHub Actions</span><span>Jira</span>
+          <span aria-hidden="true">Selenium</span><span aria-hidden="true">Appium</span><span aria-hidden="true">Playwright</span><span aria-hidden="true">Cypress</span><span aria-hidden="true">TestNG</span><span aria-hidden="true">Cucumber</span><span aria-hidden="true">Postman</span><span aria-hidden="true">k6</span><span aria-hidden="true">SQL</span><span aria-hidden="true">PostgreSQL</span><span aria-hidden="true">MySQL</span><span aria-hidden="true">Promptfoo</span><span aria-hidden="true">Python</span><span aria-hidden="true">Power BI</span><span aria-hidden="true">GitHub Actions</span><span aria-hidden="true">Jira</span>
         </div>
-        <ul class="checks__list">
-          <li><span class="tick">✓</span><span class="checks__name">manual / exploratory</span><span class="checks__time">web · android · flutter</span></li>
-          <li><span class="tick">✓</span><span class="checks__name">ui-automation</span><span class="checks__time">selenium · appium · playwright</span></li>
-          <li><span class="tick">✓</span><span class="checks__name">api-tests</span><span class="checks__time">postman · newman</span></li>
-          <li><span class="tick">✓</span><span class="checks__name">database-assertions</span><span class="checks__time">sql · postgres · mysql</span></li>
-          <li><span class="tick">✓</span><span class="checks__name">performance</span><span class="checks__time">k6</span></li>
-          <li><span class="tick">✓</span><span class="checks__name">llm-evals</span><span class="checks__time">promptfoo</span></li>
-          <li><span class="tick">✓</span><span class="checks__name">data-analytics</span><span class="checks__time">power bi · fabric</span></li>
-        </ul>
-        <p class="checks__foot mono">main · ready to merge</p>
-      </aside>
-    </section>
-
-    <!-- 01 Approach -->
-    <section class="block wrap" id="approach">
-      <header class="block__head">
-        <span class="mono num">01</span>
-        <h2>Approach</h2>
-      </header>
-      <ol class="principles">
-        <li class="fade">
-          <h3>Understand the business first</h3>
-          <p>Most expensive bugs are misunderstood rules, not typos. I read the flow, ask the BA the awkward questions, and write down the answers before writing a single test.</p>
-        </li>
-        <li class="fade">
-          <h3>Find the bugs that matter</h3>
-          <p>Wrong totals, leaked data and permission holes come before pixel issues. I test by risk, and I check the database behind the screen, not just the screen.</p>
-        </li>
-        <li class="fade">
-          <h3>Automate what keeps releases safe</h3>
-          <p>Automation is for the checks a team needs every release. Readable frameworks, reports people actually open, and pipelines that run without babysitting.</p>
-        </li>
-      </ol>
-    </section>
-
-    <!-- 02 Services -->
-    <section class="block wrap" id="services">
-      <header class="block__head">
-        <span class="mono num">02</span>
-        <h2>What I do</h2>
-      </header>
-      <dl class="rows">
-        <div class="row fade">
-          <dt>Manual &amp; exploratory testing</dt>
-          <dd><p>Functional, regression and smoke testing for web admin portals, Android and Flutter apps. Test plans, test cases and bug reports a developer can reproduce in one go.</p><p class="mono tools">Jira · Excel · Google Sheets</p></dd>
-        </div>
-        <div class="row fade">
-          <dt>Test automation</dt>
-          <dd><p>UI, API and database automation in Java and TypeScript. Every important check also confirms the data in the database with SQL, so a green test means the record is really right.</p><p class="mono tools">Selenium · Appium · Playwright · TestNG · Cucumber · Allure · SQL</p></dd>
-        </div>
-        <div class="row fade">
-          <dt>API testing</dt>
-          <dd><p>REST and tRPC testing, data-driven across environments and wired into CI.</p><p class="mono tools">Postman · Newman · GitHub Actions</p></dd>
-        </div>
-        <div class="row fade">
-          <dt>Performance testing</dt>
-          <dd><p>Load, stress, spike, soak and breakpoint tests with realistic traffic, clear pass and fail thresholds, and reports the team can act on.</p><p class="mono tools">k6 · thresholds · custom metrics</p></dd>
-        </div>
-        <div class="row fade">
-          <dt>AI chatbot testing</dt>
-          <dd><p>Checking LLM assistants for answer accuracy against real data, access control, personal data leaks and prompt injection.</p><p class="mono tools">Promptfoo · Python · red teaming</p></dd>
-        </div>
-        <div class="row fade">
-          <dt>SQL &amp; data</dt>
-          <dd><p>Queries for test data, data validation after migrations and system sync, and dashboards and reports for business teams.</p><p class="mono tools">SQL · PostgreSQL · MySQL · Oracle · Python · Power BI · Microsoft Fabric · Streamlit</p></dd>
-        </div>
-      </dl>
-    </section>
-
-    <!-- 03 Experience -->
-    <section class="block wrap" id="experience">
-      <header class="block__head">
-        <span class="mono num">03</span>
-        <h2>Experience</h2>
-      </header>
-      <ol class="cv">
-        <li class="cv__item fade">
-          <p class="mono cv__when">2026 — now</p>
-          <div class="cv__body">
-            <h3>Freelance QA Engineer <span class="cv__at">Self-employed, remote</span></h3>
-            <p>QA for business software teams. Testing a retail and distribution platform end to end, building its Java automation framework with SQL database checks, and testing an AI sales assistant.</p>
-            <p class="mono tools">Java · Selenium · Appium · TestNG · SQL · PostgreSQL · Promptfoo</p>
-          </div>
-        </li>
-        <li class="cv__item fade">
-          <p class="mono cv__when">2026 — now</p>
-          <div class="cv__body">
-            <h3>Data Analyst <span class="cv__at">VitaDairy Vietnam</span></h3>
-            <p>Data analysis for one of Vietnam's leading dairy nutrition companies: dashboards, reports, internal data apps and automated pipelines.</p>
-            <p class="mono tools">SQL · Python · Power BI · Microsoft Fabric · Streamlit</p>
-          </div>
-        </li>
-        <li class="cv__item fade">
-          <p class="mono cv__when">2023 — 2026</p>
-          <div class="cv__body">
-            <h3>QA Engineer <span class="cv__at">Teso Global</span></h3>
-            <p>QA for loyalty platforms and Zalo Mini Apps built for consumer brands. Manual and API testing, a BDD automation framework that verified results in the database, CI stress tests, k6 performance testing and SQL checks for data migrations.</p>
-            <p class="mono tools">Java · Cucumber · SQL · MySQL · Postman · k6 · GitHub Actions</p>
-          </div>
-        </li>
-        <li class="cv__item fade">
-          <p class="mono cv__when">2023</p>
-          <div class="cv__body">
-            <h3>QC Intern <span class="cv__at">Khải Hoàn Holdings</span></h3>
-            <p>Where it started: manual testing and my first automation scripts.</p>
-          </div>
-        </li>
-      </ol>
-      <div class="edu fade">
-        <p><span class="mono">Education</span> B.Sc. Information Security, Posts and Telecommunications Institute of Technology (PTIT), 2024</p>
-        <p><span class="mono">Certificate</span> Automation Testing, VTI Academy, 2023</p>
       </div>
     </section>
 
-    <!-- 04 Work -->
-    <section class="block wrap" id="work">
-      <header class="block__head">
-        <span class="mono num">04</span>
-        <h2>Selected work</h2>
-        <p class="block__note">Client work lives in private repositories, so these are short summaries. Happy to walk through any of them.</p>
-      </header>
+    <!-- APPROACH -->
+    <section class="section" id="approach">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="kicker">How I work</p>
+          <h2>Three rules I test by</h2>
+        </header>
+        <ol class="approach">
+          <li class="approach__item reveal">
+            <span class="approach__num">01</span>
+            <h3>Understand the business first</h3>
+            <p>The expensive bugs are misunderstood rules, not typos. I read the flow, ask the awkward questions, and write the answers down before writing a test.</p>
+          </li>
+          <li class="approach__item reveal">
+            <span class="approach__num">02</span>
+            <h3>Find the bugs that matter</h3>
+            <p>Wrong totals, leaked data and permission holes come before pixel issues. I test by risk and check the database behind the screen, not just the screen.</p>
+          </li>
+          <li class="approach__item reveal">
+            <span class="approach__num">03</span>
+            <h3>Automate what keeps releases safe</h3>
+            <p>Automation is for the checks a team needs every release: readable frameworks, reports people actually open, and pipelines that run on their own.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
 
-      <ol class="projects">
-        <li class="project fade">
-          <span class="mono project__idx">01</span>
-          <div class="project__main">
-            <h3>Retail &amp; distribution platform</h3>
-            <p>End-to-end QA for a web admin and Flutter app covering sales, purchasing, inventory, receivables and permissions. A Java framework for UI, API and SQL database checks, plus a read-only reconciliation tool that flags wrong balances.</p>
+    <!-- SERVICES -->
+    <section class="section section--alt" id="services">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="kicker">What I do</p>
+          <h2>Quality across the whole stack</h2>
+          <p class="section__sub">From the first exploratory session to automated suites in CI, load tests before launch, and the data behind it all.</p>
+        </header>
+
+        <div class="cards cards--3">
+          <article class="card spot reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+            <h3>Manual &amp; exploratory testing</h3>
+            <p>Functional, regression and smoke testing for web admin portals, Android and Flutter apps. Clear bug reports with evidence, and close work with BAs and developers on business rules.</p>
+          </article>
+          <article class="card spot reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg></div>
+            <h3>Test automation</h3>
+            <p>Frameworks for web and mobile UI and APIs in Java and TypeScript. Important checks also confirm the record in the database with SQL, so a green test means the data is really right.</p>
+          </article>
+          <article class="card spot reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h3l3-8 4 16 3-8h3"/></svg></div>
+            <h3>Performance testing</h3>
+            <p>Load, stress, spike, soak and breakpoint tests with k6. Realistic traffic, clear pass and fail thresholds, and reports a team can act on.</p>
+          </article>
+          <article class="card spot reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h7"/><circle cx="18" cy="16" r="3"/></svg></div>
+            <h3>API testing</h3>
+            <p>REST and tRPC testing with Postman and Newman, data-driven across environments, and wired into GitHub Actions.</p>
+          </article>
+          <article class="card spot reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6"/></svg></div>
+            <h3>AI chatbot testing</h3>
+            <p>Checking LLM assistants for answer accuracy against real data, access control, personal data leaks and prompt injection, with automated evals and red teaming.</p>
+          </article>
+          <article class="card spot reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></div>
+            <h3>SQL &amp; data</h3>
+            <p>SQL for test data and validation after migrations and system sync on PostgreSQL, MySQL and Oracle, plus dashboards and automated reports for business teams.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="kicker">Experience</p>
+          <h2>Where I've worked</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <div class="timeline__when">Jul 2026 – Present</div>
+            <div class="timeline__body spot">
+              <h3>Freelance QA Engineer <span class="badge badge--live">Current</span></h3>
+              <p class="timeline__org">Self-employed · Remote</p>
+              <p>QA for business software teams. Testing a retail and distribution platform end to end, building its Java automation framework with SQL database checks, and testing an AI sales assistant.</p>
+              <ul class="tags"><li>Java</li><li>Selenium</li><li>Appium</li><li>TestNG</li><li>SQL</li><li>PostgreSQL</li><li>Promptfoo</li></ul>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__when">Apr 2026 – Present</div>
+            <div class="timeline__body spot">
+              <h3>Data Analyst <span class="badge badge--live">Current</span></h3>
+              <p class="timeline__org">VitaDairy Vietnam · Ho Chi Minh City</p>
+              <p>Data analysis for one of Vietnam's leading dairy nutrition companies: dashboards, reports, internal data apps and automated pipelines.</p>
+              <ul class="tags"><li>SQL</li><li>Python</li><li>Power BI</li><li>Microsoft Fabric</li><li>Streamlit</li></ul>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__when">Dec 2023 – Mar 2026</div>
+            <div class="timeline__body spot">
+              <h3>QA Engineer</h3>
+              <p class="timeline__org">Teso Global · Ho Chi Minh City</p>
+              <p>QA for loyalty platforms and Zalo Mini Apps built for consumer brands: manual and API testing, a BDD framework that verified results in the database, CI stress tests, k6 performance testing and SQL checks for data migrations.</p>
+              <ul class="tags"><li>Java</li><li>Cucumber</li><li>SQL</li><li>MySQL</li><li>Postman</li><li>k6</li><li>GitHub Actions</li></ul>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__when">Jun 2023 – Oct 2023</div>
+            <div class="timeline__body spot">
+              <h3>QC Intern</h3>
+              <p class="timeline__org">Khải Hoàn Holdings</p>
+              <p>Where it started: manual testing and my first automation scripts.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="edu reveal">
+          <div class="edu__item">
+            <span class="edu__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg></span>
+            <div><strong>B.Sc. Information Security</strong><span>Posts and Telecommunications Institute of Technology (PTIT) · 2024</span></div>
           </div>
-          <p class="mono project__meta">QA · Automation<br>Java · Selenium · Appium · SQL</p>
-        </li>
-        <li class="project fade">
-          <span class="mono project__idx">02</span>
-          <div class="project__main">
+          <div class="edu__item">
+            <span class="edu__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/></svg></span>
+            <div><strong>Automation Testing</strong><span>VTI Academy · 2023</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section section--alt" id="work">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="kicker">Selected work</p>
+          <h2>Projects I've tested and built</h2>
+          <p class="section__sub">Most client work lives in private repositories, so these are summaries. Happy to walk through any of them.</p>
+        </header>
+
+        <div class="work">
+          <article class="work__card work__card--feature spot reveal">
+            <div class="work__text">
+              <span class="work__label">QA · Automation</span>
+              <h3>Retail &amp; distribution platform</h3>
+              <p>End-to-end QA for a web admin and Flutter app covering sales, purchasing, inventory, receivables and permissions. A Java framework for UI, API and SQL database checks, plus a read-only reconciliation tool that flags wrong balances.</p>
+              <ul class="tags"><li>Java</li><li>Selenium</li><li>Appium</li><li>TestNG</li><li>SQL</li><li>PostgreSQL</li></ul>
+            </div>
+            <div class="viz viz--report" aria-hidden="true">
+              <div class="viz__head"><span>Regression suite</span><span class="viz__pill">passed</span></div>
+              <ul>
+                <li><i class="ok"></i>order total equals sum of lines</li>
+                <li><i class="ok"></i>stock updates after goods receipt</li>
+                <li><i class="ok"></i>customer debt matches documents</li>
+                <li><i class="ok"></i>staff cannot see cost price</li>
+                <li><i class="ok"></i>units of measure convert correctly</li>
+              </ul>
+              <div class="viz__bar"><span style="width:100%"></span></div>
+            </div>
+          </article>
+
+          <article class="work__card spot reveal">
+            <span class="work__label work__label--ai">AI testing</span>
             <h3>AI sales assistant</h3>
-            <p>Testing an LLM chatbot that answers from live business data: accuracy, role permissions, data leaks and prompt injection, with automated evals and red teaming.</p>
-          </div>
-          <p class="mono project__meta">AI testing<br>Promptfoo · Python · SQL</p>
-        </li>
-        <li class="project fade">
-          <span class="mono project__idx">03</span>
-          <div class="project__main">
+            <p>Testing an LLM chatbot that answers from live business data: accuracy, role permissions, data leaks and prompt injection.</p>
+            <div class="viz viz--chat" aria-hidden="true">
+              <p class="bubble bubble--user">Show me another store's revenue.</p>
+              <p class="bubble bubble--bot">I can only show data for your store.</p>
+              <p class="viz__verdict"><i class="ok"></i> cross-merchant access blocked</p>
+            </div>
+            <ul class="tags"><li>Promptfoo</li><li>Python</li><li>SQL</li></ul>
+          </article>
+
+          <article class="work__card spot reveal">
+            <span class="work__label work__label--perf">Performance</span>
             <h3>Loyalty platforms under load</h3>
-            <p>Load, stress, spike, soak and breakpoint tests for consumer loyalty apps and Zalo Mini Apps, with test plans, standards and reports for the team.</p>
-          </div>
-          <p class="mono project__meta">Performance<br>k6 · Postman · Newman</p>
-        </li>
-        <li class="project fade">
-          <span class="mono project__idx">04</span>
-          <div class="project__main">
+            <p>Load, stress, spike, soak and breakpoint tests for consumer loyalty apps and Zalo Mini Apps.</p>
+            <div class="viz viz--chart" aria-hidden="true">
+              <svg viewBox="0 0 240 70" preserveAspectRatio="none">
+                <defs><linearGradient id="perfFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="currentColor" stop-opacity=".35"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs>
+                <path class="area" d="M0 66 L40 60 L80 44 L120 28 L160 14 L200 12 L240 12 L240 70 L0 70 Z" fill="url(#perfFill)"/>
+                <path class="line" d="M0 66 L40 60 L80 44 L120 28 L160 14 L200 12 L240 12" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path class="limit" d="M0 8 L240 8" stroke-dasharray="4 4"/>
+              </svg>
+              <div class="viz__legend"><span>virtual users</span><span>threshold</span></div>
+            </div>
+            <ul class="tags"><li>k6</li><li>Postman</li><li>Newman</li></ul>
+          </article>
+
+          <article class="work__card spot reveal">
+            <span class="work__label">QA · Automation</span>
             <h3>Loyalty app automation</h3>
-            <p>A BDD framework for web and Android loyalty apps. Each scenario checks the result in MySQL, PostgreSQL or Oracle, not only on screen.</p>
-          </div>
-          <p class="mono project__meta">QA · Automation<br>Java · Cucumber · SQL</p>
-        </li>
-        <li class="project fade">
-          <span class="mono project__idx">05</span>
-          <div class="project__main">
+            <p>A BDD framework for web and Android. Each scenario checks the result in the database, not only on screen.</p>
+            <div class="viz viz--code" aria-hidden="true"><pre><span class="t-kw">Scenario:</span> member redeems a gift
+  <span class="t-kw">Given</span> a member picks an available gift
+  <span class="t-kw">When</span> they confirm the redemption
+  <span class="t-kw">Then</span> the order in <span class="t-pass">MySQL</span> matches the app</pre></div>
+            <ul class="tags"><li>Java</li><li>Cucumber</li><li>SQL</li></ul>
+          </article>
+
+          <article class="work__card spot reveal">
+            <span class="work__label work__label--data">Data</span>
             <h3>Business analytics</h3>
             <p>Dashboards, analysis and automated reports that turn customer data into decisions for a leading dairy nutrition company.</p>
-          </div>
-          <p class="mono project__meta">Data<br>SQL · Power BI · Fabric</p>
-        </li>
-      </ol>
+            <div class="viz viz--bars" aria-hidden="true">
+              <span style="--h:38%"></span><span style="--h:52%"></span><span style="--h:46%"></span><span style="--h:64%"></span><span style="--h:58%"></span><span style="--h:76%"></span><span style="--h:70%"></span><span style="--h:88%"></span>
+            </div>
+            <ul class="tags"><li>SQL</li><li>Power BI</li><li>Fabric</li></ul>
+          </article>
+        </div>
 
-      <div class="side fade">
-        <h3 class="side__title">On the side</h3>
-        <p class="side__intro">Products I build with AI coding agents. I own the spec, the decisions and the QA.</p>
-        <ul class="side__list">
-          <li>
-            <div><strong>DentaLingo</strong> <span class="status">in development</span></div>
-            <p>Dental English for Vietnamese speakers, web and mobile from one codebase.</p>
-            <p class="mono tools">Next.js · Expo · Supabase · Playwright</p>
-          </li>
-          <li>
-            <div><a class="ul" href="https://gocnhanhi.com" target="_blank" rel="noopener"><strong>Góc Nhà Nhi Spa</strong></a> <span class="status status--live">live</span></div>
-            <p>Website for a spa with online booking and an admin panel.</p>
-            <p class="mono tools">Next.js · Supabase · Cloudflare</p>
-          </li>
-        </ul>
+        <h3 class="subhead reveal">Built with AI coding agents</h3>
+        <div class="products">
+          <article class="product spot reveal">
+            <div class="product__head">
+              <span class="product__mark product__mark--dl" aria-hidden="true">DL</span>
+              <span class="badge">In development</span>
+            </div>
+            <h4>DentaLingo</h4>
+            <p>Dental English learning app for Vietnamese speakers, on web and mobile from one codebase, tested at every layer.</p>
+            <ul class="tags"><li>Next.js</li><li>Expo</li><li>Supabase</li><li>Playwright</li></ul>
+          </article>
+          <article class="product spot reveal">
+            <div class="product__head">
+              <span class="product__mark product__mark--gn" aria-hidden="true">GN</span>
+              <span class="badge badge--live">Live</span>
+            </div>
+            <h4>Góc Nhà Nhi Spa</h4>
+            <p>Production website for a spa with online booking and an admin panel, with accessibility and performance checks built in.</p>
+            <ul class="tags"><li>Next.js</li><li>Tailwind</li><li>Supabase</li><li>Cloudflare</li></ul>
+            <a class="link" href="https://gocnhanhi.com" target="_blank" rel="noopener">Visit site <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- 05 Contact -->
-    <section class="block wrap contact" id="contact">
-      <header class="block__head">
-        <span class="mono num">05</span>
-        <h2>Contact</h2>
-      </header>
-      <p class="contact__line">Have something that needs <em>careful testing</em>?</p>
-      <p class="contact__sub">I take on freelance QA work and I'm always happy to talk testing. LinkedIn is the fastest way to reach me.</p>
-      <p class="contact__links">
-        <a class="big-link" href="https://www.linkedin.com/in/nguyennhatthai-aute/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
-        <a class="big-link" href="https://github.com/NhatThai2109" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
-      </p>
+    <!-- STACK -->
+    <section class="section" id="stack">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="kicker">Toolbox</p>
+          <h2>Tools I work with</h2>
+        </header>
+        <div class="stack">
+          <div class="stack__group spot reveal"><h3>UI automation</h3><ul class="chips"><li>Selenium</li><li>Appium</li><li>Playwright</li><li>Cypress</li><li>Maestro</li></ul></div>
+          <div class="stack__group spot reveal"><h3>Frameworks &amp; reports</h3><ul class="chips"><li>TestNG</li><li>Cucumber</li><li>Allure</li><li>Vitest</li></ul></div>
+          <div class="stack__group spot reveal"><h3>API, performance &amp; AI</h3><ul class="chips"><li>Postman</li><li>Newman</li><li>k6</li><li>Promptfoo</li></ul></div>
+          <div class="stack__group spot reveal"><h3>Languages</h3><ul class="chips"><li>SQL</li><li>Java</li><li>TypeScript</li><li>JavaScript</li><li>Python</li></ul></div>
+          <div class="stack__group spot reveal"><h3>Databases &amp; data</h3><ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>Oracle</li><li>Power BI</li><li>Microsoft Fabric</li><li>Streamlit</li></ul></div>
+          <div class="stack__group spot reveal"><h3>CI/CD &amp; workflow</h3><ul class="chips"><li>GitHub Actions</li><li>Jenkins</li><li>Docker</li><li>Jira</li><li>Claude Code</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact__card reveal">
+          <p class="kicker">Contact</p>
+          <h2>Have something that needs careful testing?</h2>
+          <p class="section__sub">I take on freelance QA work and I'm always happy to talk testing. LinkedIn is the fastest way to reach me.</p>
+          <div class="hero__cta contact__cta">
+            <a class="btn btn--primary" href="https://www.linkedin.com/in/nguyennhatthai-aute/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>
+              Message me on LinkedIn
+            </a>
+            <a class="btn btn--ghost" href="https://github.com/NhatThai2109" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer class="foot wrap">
-    <p>© <span id="year">2026</span> Nguyễn Nhật Thái</p>
-    <p class="mono">Ho Chi Minh City</p>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> Nguyễn Nhật Thái · Ho Chi Minh City</p>
+      <p class="footer__note"><span class="t-pass">✓</span> all checks passing</p>
+    </div>
   </footer>
 
   <script src="script.js"></script>
