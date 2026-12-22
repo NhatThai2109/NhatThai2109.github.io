@@ -35,6 +35,7 @@
         <a href="#services">What I do</a>
         <a href="#experience">Experience</a>
         <a href="#work">Work</a>
+        <a href="#products">Products</a>
         <a href="#contact">Contact</a>
       </nav>
       <div class="nav__actions">
@@ -266,7 +267,7 @@
       <div class="container">
         <header class="section__head reveal">
           <p class="kicker">Selected work</p>
-          <h2>Projects I've tested and built</h2>
+          <h2>Projects I've tested</h2>
           <p class="section__sub">Most client work lives in private repositories, so these are summaries. Happy to walk through any of them.</p>
         </header>
 
@@ -340,34 +341,83 @@
             <ul class="tags"><li>SQL</li><li>Power BI</li><li>Fabric</li></ul>
           </article>
         </div>
+      </div>
+    </section>
 
-        <h3 class="subhead reveal">Built with AI coding agents</h3>
-        <div class="products">
-          <article class="product spot reveal">
-            <div class="product__head">
-              <span class="product__mark product__mark--dl" aria-hidden="true">DL</span>
-              <span class="badge">In development</span>
+    <!-- PRODUCTS -->
+    <section class="section" id="products">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="kicker">Products</p>
+          <h2>Systems I build, not just test</h2>
+          <p class="section__sub">Built with AI coding agents. I own the spec, the decisions and the QA, and money and permissions get tested first.</p>
+        </header>
+
+        <div class="work">
+          <article class="work__card work__card--feature spot reveal">
+            <div class="work__text">
+              <div class="work__top"><span class="work__label">CRM · Web &amp; mobile</span><span class="badge">Demo</span></div>
+              <h3>CareFirst CRM</h3>
+              <p>One place for sales, customer care and accounting to follow a customer from quote to delivery, payment and renewal. It includes an AI assistant that works within each user's permissions and asks before sensitive changes.</p>
+              <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Prisma</li><li>PostgreSQL</li><li>Expo</li></ul>
             </div>
-            <h4>DentaLingo</h4>
-            <p>Dental English learning app for Vietnamese speakers, on web and mobile from one codebase, tested at every layer.</p>
+            <div class="viz viz--report" aria-hidden="true">
+              <div class="viz__head"><span>Customer journey</span><span class="viz__pill">reconciled</span></div>
+              <ul>
+                <li><i class="ok"></i>quote approved</li>
+                <li><i class="ok"></i>order created from quote</li>
+                <li><i class="ok"></i>delivery signed off</li>
+                <li><i class="ok"></i>bank transfer matched</li>
+                <li><i class="ok"></i>renewal scheduled</li>
+              </ul>
+              <div class="viz__bar"><span style="width:100%"></span></div>
+            </div>
+          </article>
+
+          <article class="work__card spot reveal">
+            <div class="work__top"><span class="work__label work__label--data">CRM · Healthcare</span><span class="badge">Demo</span></div>
+            <h3>Health check-up CRM</h3>
+            <p>Quotes, contracts and orders for company health check-ups. The final bill follows the people who actually attended.</p>
+            <div class="viz viz--rows" aria-hidden="true">
+              <p><span>Registered</span><b>120</b></p>
+              <p><span>Attended</span><b>114</b></p>
+              <p class="is-total"><span>Billed</span><b>114</b></p>
+            </div>
+            <ul class="tags"><li>Next.js</li><li>PostgreSQL</li><li>Expo</li></ul>
+          </article>
+
+          <article class="work__card spot reveal">
+            <div class="work__top"><span class="work__label work__label--ai">Education</span><span class="badge">Demo</span></div>
+            <h3>Online classroom platform</h3>
+            <p>Scheduling, homework, reports and tuition for Vietnamese children studying in Japan, in Vietnamese and Japanese.</p>
+            <div class="viz viz--clocks" aria-hidden="true">
+              <p><b>19:00</b><span>Tokyo</span></p>
+              <p><b>17:00</b><span>Hà Nội</span></p>
+            </div>
+            <ul class="tags"><li>Next.js</li><li>Prisma</li><li>PostgreSQL</li></ul>
+          </article>
+
+          <article class="work__card spot reveal">
+            <div class="work__top"><span class="work__label work__label--data">Education</span><span class="badge badge--live">Live</span></div>
+            <h3>DentaLingo</h3>
+            <p>Dental English for Vietnamese speakers, with vocabulary, clinical dialogues and speaking practice with an AI coach. Web and mobile from one codebase.</p>
+            <a class="link" href="https://dentalingo-app.vercel.app" target="_blank" rel="noopener">Visit site <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
             <ul class="tags"><li>Next.js</li><li>Expo</li><li>Supabase</li><li>Playwright</li></ul>
           </article>
-          <article class="product spot reveal">
-            <div class="product__head">
-              <span class="product__mark product__mark--gn" aria-hidden="true">GN</span>
-              <span class="badge badge--live">Live</span>
-            </div>
-            <h4>Góc Nhà Nhi Spa</h4>
-            <p>Production website for a spa with online booking and an admin panel, with accessibility and performance checks built in.</p>
-            <ul class="tags"><li>Next.js</li><li>Tailwind</li><li>Supabase</li><li>Cloudflare</li></ul>
+
+          <article class="work__card spot reveal">
+            <div class="work__top"><span class="work__label">Website</span><span class="badge badge--live">Live</span></div>
+            <h3>Góc Nhà Nhi Spa</h3>
+            <p>Production website for a spa, with online booking and an admin panel.</p>
             <a class="link" href="https://gocnhanhi.com" target="_blank" rel="noopener">Visit site <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <ul class="tags"><li>Next.js</li><li>Supabase</li><li>Cloudflare</li></ul>
           </article>
         </div>
       </div>
     </section>
 
     <!-- STACK -->
-    <section class="section" id="stack">
+    <section class="section section--alt" id="stack">
       <div class="container">
         <header class="section__head reveal">
           <p class="kicker">Toolbox</p>
